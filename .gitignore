@@ -1,3 +1,7 @@
 Manifest.toml
 build/
 site/
+
+# plots written by 3.US_SW07/main.jl
+3.US_SW07/irf.png
+3.US_SW07/stoch_shk.png
